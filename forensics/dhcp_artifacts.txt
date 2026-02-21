@@ -1,0 +1,8 @@
+DHCP Server: 192.168.0.1
+Client MAC: 00:0b:82:01:fc:42
+Assigned IP: 192.168.0.10
+
+Packet #1: DHCP Discover - 0.0.0.0 -> 255.255.255.255
+Packet #2: DHCP Offer - 192.168.0.1 -> 192.168.0.10
+Packet #3: DHCP Request - 0.0.0.0 -> 255.255.255.255
+Packet #4: DHCP ACK - 192.168.0.1 -> 192.168.0.10
